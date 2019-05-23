@@ -1,1 +1,6 @@
-Welcome to the max-node-red-workshop wiki!
+Have you ever wanted to classify images, recognize faces or places in images, process natural language or text, or create recommendations based on time-series data in one of your applications? With deep-learning (machine learning using deep neural networks) you can do this, and much more. The Model Asset eXchange (MAX) on IBM Developer is a place where you can find and use free open source deep learning models for text, image, audio, and video processing.
+
+We will use three different MAX models in this tutorial:
+1. MAX Object Detector: recognizes the objects present in an image from the 80 different high-level classes of objects in the [COCO Dataset](http://cocodataset.org/#home).
+2. MAX Image Caption Generator: generates captions from a fixed vocabulary that describe the contents of images in the [COCO Dataset](http://cocodataset.org/#home).
+3. MAX Facial Age Estimator: detects faces in an image, extracts facial features for each face detected and finally predicts the age of each face. 
